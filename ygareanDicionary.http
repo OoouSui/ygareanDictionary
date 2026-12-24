@@ -1,0 +1,13 @@
+@ygareanDicionary_HostAddress = http://localhost:5226
+
+### Consultar substantivos
+GET {{ygareanDicionary_HostAddress}}/api/dictionary/words?Classe=Substantivo
+Accept: application/json
+
+### Consultar verbos
+GET {{ygareanDicionary_HostAddress}}/api/dictionary/words?Classe=Verbo
+Accept: application/json
+
+### Consultar por ID
+GET {{ygareanDicionary_HostAddress}}/api/dictionary/words/1
+Accept: application/json

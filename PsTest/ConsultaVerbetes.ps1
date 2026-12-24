@@ -1,0 +1,1 @@
+﻿Invoke-RestMethod -Uri "http://localhost:5226/api/dictionary/words/2" -Method Get
